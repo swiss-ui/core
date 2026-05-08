@@ -1,0 +1,174 @@
+/* SPDX-FileCopyrightText: 2026 AnmiTaliDev <anmitalidev@nuros.org> */
+/* SPDX-License-Identifier: AGPL-3.0-only */
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-normal);
+  color: var(--color-text-primary);
+  background-color: var(--color-background-primary);
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--font-line-height-tight);
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--font-line-height-tight);
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+
+h3 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--font-line-height-tight);
+  color: var(--color-text-primary);
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-tight);
+  color: var(--color-text-primary);
+}
+
+h5 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-normal);
+  color: var(--color-text-primary);
+}
+
+h6 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-normal);
+  color: var(--color-text-primary);
+}
+
+p {
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-normal);
+  color: var(--color-text-primary);
+}
+
+a {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing-standard);
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+ul, ol {
+  padding-left: var(--spacing-5);
+}
+
+ul {
+  list-style: disc;
+}
+
+ol {
+  list-style: decimal;
+}
+
+li {
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-normal);
+}
+
+li + li {
+  margin-top: var(--spacing-2);
+}
+
+blockquote {
+  border-left: var(--border-width-thick) solid var(--color-border-primary);
+  padding-left: var(--spacing-5);
+  margin-left: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-relaxed);
+}
+
+code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.875em;
+  background-color: var(--color-background-secondary);
+  color: var(--color-text-primary);
+  padding: 0.1em 0.3em;
+  border-radius: var(--border-radius-sm);
+}
+
+pre {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: var(--font-size-sm);
+  background-color: var(--color-background-secondary);
+  color: var(--color-text-primary);
+  padding: var(--spacing-5);
+  overflow-x: auto;
+  line-height: var(--font-line-height-relaxed);
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+table {
+  width: 100%;
+  font-size: var(--font-size-base);
+}
+
+thead {
+  border-bottom: var(--border-width-thick) solid var(--color-border-primary);
+}
+
+tbody tr {
+  border-bottom: var(--border-width-thin) solid var(--color-border-secondary);
+}
+
+th {
+  font-weight: var(--font-weight-bold);
+  text-align: left;
+  padding: var(--spacing-3) var(--spacing-4);
+  color: var(--color-text-primary);
+}
+
+td {
+  padding: var(--spacing-3) var(--spacing-4);
+  color: var(--color-text-primary);
+}
+
+hr {
+  border: none;
+  border-top: var(--border-width-thin) solid var(--color-border-secondary);
+  margin: var(--spacing-6) 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--spacing-2);
+}

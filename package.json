@@ -1,0 +1,36 @@
+{
+  "name": "@swiss-ui/core",
+  "version": "0.1.0",
+  "description": "Base CSS layer for Swiss UI design system",
+  "license": "AGPL-3.0-only",
+  "author": "AnmiTaliDev <anmitalidev@nuros.org>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swiss-ui/core.git"
+  },
+  "homepage": "https://github.com/swiss-ui/core#readme",
+  "bugs": {
+    "url": "https://github.com/swiss-ui/core/issues"
+  },
+  "exports": {
+    ".": "./src/index.css",
+    "./reset": "./src/reset.css",
+    "./base": "./src/base.css",
+    "./typography": "./src/typography.css",
+    "./layout": "./src/layout.css"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "swiss-ui",
+    "css",
+    "design-system",
+    "swiss-design",
+    "typography",
+    "layout"
+  ],
+  "peerDependencies": {
+    "@swiss-ui/tokens": ">=1.0.0"
+  }
+}
